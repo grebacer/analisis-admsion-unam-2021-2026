@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+    <title>Resultados UNAM - Licenciatura Noviembre 2025</title>
+    <!-- Meta tags esenciales -->
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="keywords"
+    content="UNAM, Dirección, General, Administración, Escolar, Servicios, Escolares, Concursos, Ingreso, estudiantes, académicos, egresados, alumnos, publicación, resultados, dgae, admisión, licenciatura, posgrado, maestría, bachillerato, educación, a, distancia, abierta">
+<meta name="description"
+    content="UNAM, Dirección General de Administración Escolar, Servicios Escolares, Concursos de Ingreso a la UNAM, Administración Escolar">
+<meta name="theme-color" content="#1C3D6C">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">    <!-- Meta tags para redes sociales (Open Graph) -->
+    <meta property="og:title" content="Dirección General de Administración Escolar UNAM">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.dgae.unam.mx/">
+<meta property="og:image" content="https://www.dgae.unam.mx/imagenes/torre.png">
+<meta property="og:description" content="Dirección General de Administración Escolar UNAM">    <title>Resultados Modernos — Concurso</title>
+    <!-- Favicons y CSS externos (tu sistema) -->
+    <link href="/assets/images/favicon.ico" rel="shortcut icon" type="image/x-icon">
+<link href="/assets/images/custom_icon.png" rel="apple-touch-icon">
+<link href="/assets/images/custom_icon.png" sizes="150x150" rel="icon">    <!-- Bootstrap 5 CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+<!-- Fuentes externas -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+    href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">    <link href="/assets/css/variables.css" rel="stylesheet">
+<link href="/assets/css/estilo_dgae_v5.css" rel="stylesheet">
+<link href="/assets/css/navbar_v5.css" rel="stylesheet">
+<link href="/assets/css/footer.css" rel="stylesheet">    <style>
+        body { background-color: #f8fafc; }
+        .search-container { margin-bottom: 24px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06); border-radius: 10px; overflow: hidden; background: #fff; }
+        .input-group-text { background-color: #1a3a5f; color: #fff; border: none; }
+        .btn-number { background-color: #1a3a5f; color: white; border: none; border-radius: 12px; transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94); padding: 1rem; text-align: left; height: 100; display: flex; flex-direction: column; justify-content: space-between; gap: .5rem; white-space: normal; text-decoration: none; }
+        .btn-number:hover { transform: translateY(-4px); box-shadow: 0 10px 30px rgba(26, 58, 95, 0.15); }
+        .btn-number .numero { font-size: 1.2rem; font-weight: 700; letter-spacing: .6px; transition: color 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+        .btn-number:hover .numero { color: #000; }
+        .btn-number .meta { font-size: .9rem; opacity: .95; transition: opacity 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+        .badge-aciertos { background: #ffd43b; color: #1a1a1a; font-weight: 700; transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+        .btn-number:hover .badge-aciertos { transform: scale(1.05); }
+        .badge-status-s { background: #38b000; color: #fff; transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+        .btn-number:hover .badge-status-s { transform: scale(1.05); }
+        .badge-status-n { background: #6c757d; color: #fff; transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+        .btn-number:hover .badge-status-n { transform: scale(1.05); }
+        .badge-status-c { background: #e63946; color: #fff; transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+        .btn-number:hover .badge-status-c { transform: scale(1.05); }
+        .detalle { font-size: .85rem; color: #fff; transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+        .btn-number:hover .detalle { color: #000; }
+        .result-stats { background: #d9edf7; padding: 12px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04); }
+        .no-results-card { background-color: #fff3cd; border: 1px solid #ffeeba; color: #856404; padding: 20px; border-radius: 8px; text-align: center; animation: fadeIn 0.4s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: translateY(0); } }
+        @media (max-width: 576px) { .btn-number { padding: .75rem; } .btn-number .numero { font-size: 1rem; } }
+        .badge-status-none { background: #f8f9fa; color: #6c757d; border: 1px solid #dee2e6; transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+    </style>
+</head>
+<body id="inicio">
+    <div id="skiptocontent"><a href="#maincontent" class="visually-hidden-focusable">Saltarse al contenido</a></div>
+      <!-- Nav -->
+      <!-- Primera Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-primary">
+  <div class="container d-flex justify-content-between align-items-center" style="height: 110px;">
+    <!-- Logo UNAM -->
+    <a href="https://www.unam.mx" class="navbar-brand">
+      <img src="/assets/images/escudo_unam_completow.svg" alt="UNAM Logo" class="logo-complete" style="height: 90px;">
+      <img src="/assets/images/escudo_unam_solow.svg" alt="UNAM Logo" class="logo-simple"
+        style="height: 90px; display: none;">
+    </a>
+    <!-- Logo DGAE -->
+    <a href="https://www.dgae.unam.mx" class="navbar-brand">
+      <img src="/assets/images/escudo_dgae_completow.svg" alt="DGAE Logo" class="logo-complete" style="height: 70px;">
+      <img src="/assets/images/escudo_dgae_solow.svg" alt="DGAE Logo" class="logo-simple"
+        style="height: 70px; display: none;">
+    </a>
+  </div>
+</nav>
+
+<!-- Segunda Navbar -->
+<nav id="secondary-navbar" class="navbar navbar-expand-lg navbar-light">
+  <div class="container">
+    <!-- Small Logo (oculto inicialmente) -->
+    <a href="https://www.dgae.unam.mx/" class="navbar-brand small-logo d-none">
+      UNAM - DGAE
+    </a>
+    <!-- Menú de Navegación -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link link-barra" href="https://www.dgae.unam.mx/index.html#inicio">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link link-barra" href="https://www.dgae.unam.mx/index.html#admision">Admisión</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link link-barra" href="https://www.dgae.unam.mx/index.html#alumnos">Alumnos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link link-barra" href="https://www.dgae.unam.mx/index.html#egreso">Egreso</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link link-barra" href="https://www.dgae.unam.mx/administrativos.html">Administrativos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link link-barra" href="https://www.dgae.unam.mx/nosotros.html">Nosotros</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link link-barra" href="https://www.dgae.unam.mx/busqueda.html">
+            <i class="fa fa-search"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>      <!-- /Nav -->
+    <main id="maincontent" role="main" class="container my-4">
+        <header class="text-center mb-4">
+            <h1 tabindex="0">Concurso Licenciatura Noviembre 2025</h1>
+            <h2 tabindex="0">(402)  BIBLIOTECOLOGIA Y ESTUDIOS DE LA INFORMACION       
+</h2>
+            <h4 class="text-muted" tabindex="0"> FACULTAD DE FILOSOFIA Y LETRAS              
+ — A Distancia</h4>
+        </header>
+        <div class="row mb-3 g-3 align-items-center">
+            <div class="col-md-12">
+                <div class="result-stats d-flex flex-wrap gap-2 align-items-center">
+                    <div class="me-3"><strong>Oferta:</strong> <span id="stat-oferta">-</span></div>
+                    <div class="me-3"><strong>Aspirantes:</strong> <span id="stat-aspirantes">-</span></div>
+                    <div class="me-3"><strong>Presentaron:</strong> <span id="stat-presentaron">-</span></div>
+                    <div class="me-3"><strong>Minimos:</strong> <span id="stat-aciertos">-</span></div>
+                    <div class="me-3"><strong>Seleccionados:</strong> <span id="stat-seleccionados">-</span></div>
+                    <div class="ms-auto">
+                        <span class="badge bg-light text-dark"><i class="fas fa-users me-2"></i> <span id="showing-count">0</span> / <span id="total-count">0</span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row mb-3">
+           <div class="col-md-12">
+               <div class="d-flex flex-wrap gap-3 justify-content-center align-items-center p-3 bg-light rounded">
+                   <!-- <span class="fw-bold text-muted">Leyenda:</span> -->
+                   <div class="d-flex align-items-center gap-1">
+                       <span class="badge badge-status-s rounded-pill px-2">S</span>
+                       <small class="text-muted">Seleccionado</small>
+                   </div>
+                   <div class="d-flex align-items-center gap-1">
+                       <span class="badge badge-status-n rounded-pill px-2">N</span>
+                       <small class="text-muted">No presentado</small>
+                   </div>
+                   <div class="d-flex align-items-center gap-1">
+                       <span class="badge badge-status-c rounded-pill px-2">C</span>
+                       <small class="text-muted">Cancelado</small>
+                   </div>
+                   <div class="d-flex align-items-center gap-1">
+                       <span class="badge bg-light text-dark border rounded-pill px-2">—</span>
+                       <small class="text-muted">No seleccionado</small>
+                   </div>
+               </div>
+           </div>
+       </div>
+        <div class="row mb-3 g-3 align-items-center">
+            <div class="col-md-12">
+                <div class="search-container p-2">
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="fas fa-search"></i></span>
+                        <input id="search-input" type="search" class="form-control"
+                            placeholder="Buscar por número, aciertos, detalles..." aria-label="Buscar">
+                    </div>
+                </div>
+               <div class="mt-3 text-center">
+                 <small class="text-muted">Haz clic en tu número para ir directo al diagnóstico / consulta.</small>
+               </div>
+            </div>
+        </div>
+        <section>
+            <div id="buttons-container" class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3"></div>
+            <div id="no-results" class="no-results-card mt-4 d-none text-center p-4 bg-light text-warning border border-warning rounded">
+                <i class="fas fa-exclamation-triangle fa-2x mb-3"></i>
+                <h4>No se encontraron resultados</h4>
+            </div>
+        </section>
+    </main>
+    <script>
+    const stats = {
+        oferta: 40,
+        aspirantes: 174,
+        presentaron: 131,
+        aciertosMinimos: 64,
+        seleccionados: 40
+    };
+    const aspirantes = [
+      { "numero": "352022", "aciertos": 65, "acreditado": "S", "detalles": "Cita para entregar documentaci&oacute;n.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352023", "aciertos": 65, "acreditado": "S", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352040", "aciertos": 49, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352195", "aciertos": 74, "acreditado": "S", "detalles": "Cita para entregar documentaci&oacute;n.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352215", "aciertos": 41, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352259", "aciertos": 56, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352288", "aciertos": 61, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352356", "aciertos": 53, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352357", "aciertos": 50, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352358", "aciertos": 61, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352369", "aciertos": 80, "acreditado": "S", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352415", "aciertos": 64, "acreditado": "S", "detalles": "Cita para entregar documentaci&oacute;n.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352417", "aciertos": 76, "acreditado": "S", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352426", "aciertos": 53, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352451", "aciertos": 78, "acreditado": "S", "detalles": "Cita para entregar documentaci&oacute;n.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352484", "aciertos": 45, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352599", "aciertos": 45, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352608", "aciertos": 57, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352630", "aciertos": -1, "acreditado": "S", "detalles": "Cita para aclarar situaci&oacute;n escolar.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352637", "aciertos": 80, "acreditado": "S", "detalles": "Cita para entregar documentaci&oacute;n.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352656", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352705", "aciertos": 52, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352806", "aciertos": 33, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352813", "aciertos": 50, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352847", "aciertos": 54, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352848", "aciertos": 39, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352879", "aciertos": 42, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352882", "aciertos": 63, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "352990", "aciertos": -1, "acreditado": "S", "detalles": "Cita para aclarar situaci&oacute;n escolar.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353051", "aciertos": 55, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353064", "aciertos": 63, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353302", "aciertos": 45, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353324", "aciertos": 64, "acreditado": "S", "detalles": "Cita para entregar documentaci&oacute;n.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353329", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353330", "aciertos": 96, "acreditado": "S", "detalles": "Cita para entregar documentaci&oacute;n.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353343", "aciertos": 44, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353374", "aciertos": 59, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353385", "aciertos": 39, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353386", "aciertos": 84, "acreditado": "S", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353418", "aciertos": 58, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353451", "aciertos": 62, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353463", "aciertos": 46, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353474", "aciertos": 79, "acreditado": "S", "detalles": "Cita para entregar documentaci&oacute;n.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353516", "aciertos": 35, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353607", "aciertos": 61, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353615", "aciertos": 56, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353624", "aciertos": 57, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353655", "aciertos": 54, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353688", "aciertos": 58, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353701", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353714", "aciertos": 60, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353743", "aciertos": 68, "acreditado": "S", "detalles": "Cita para entregar documentaci&oacute;n.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353791", "aciertos": 73, "acreditado": "S", "detalles": "Cita para entregar documentaci&oacute;n.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353799", "aciertos": 41, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353817", "aciertos": 59, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353821", "aciertos": 55, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353864", "aciertos": 60, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353869", "aciertos": 47, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353941", "aciertos": 57, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353946", "aciertos": 56, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "353992", "aciertos": 102, "acreditado": "S", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354039", "aciertos": 46, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354156", "aciertos": 47, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354171", "aciertos": -1, "acreditado": "S", "detalles": "Cita para aclarar situaci&oacute;n escolar.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354213", "aciertos": 57, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354216", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354278", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354312", "aciertos": 65, "acreditado": "S", "detalles": "Cita para entregar documentaci&oacute;n.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354338", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354398", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354402", "aciertos": 29, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354666", "aciertos": 74, "acreditado": "S", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354706", "aciertos": 62, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354741", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354747", "aciertos": 41, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354756", "aciertos": 51, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354810", "aciertos": 45, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354924", "aciertos": 46, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354947", "aciertos": 75, "acreditado": "S", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354974", "aciertos": 71, "acreditado": "S", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354985", "aciertos": 59, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "354998", "aciertos": 65, "acreditado": "S", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355069", "aciertos": 49, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355079", "aciertos": 62, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355191", "aciertos": 42, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355223", "aciertos": 58, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355234", "aciertos": 48, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355247", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355263", "aciertos": 63, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355289", "aciertos": 35, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355295", "aciertos": 42, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355301", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355364", "aciertos": 67, "acreditado": "S", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355451", "aciertos": 48, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355462", "aciertos": 85, "acreditado": "S", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355484", "aciertos": 51, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355497", "aciertos": 66, "acreditado": "S", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355613", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355647", "aciertos": 82, "acreditado": "S", "detalles": "Cita para entregar documentaci&oacute;n.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355715", "aciertos": 90, "acreditado": "S", "detalles": "Cita para entregar documentaci&oacute;n.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355790", "aciertos": 40, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355835", "aciertos": 65, "acreditado": "S", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355870", "aciertos": 86, "acreditado": "S", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355872", "aciertos": 51, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "355932", "aciertos": -1, "acreditado": "S", "detalles": "Cita para aclarar situaci&oacute;n escolar.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356049", "aciertos": 50, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356067", "aciertos": 60, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356075", "aciertos": 86, "acreditado": "S", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356090", "aciertos": 78, "acreditado": "S", "detalles": "Cita para entregar documentaci&oacute;n.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356134", "aciertos": 43, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356148", "aciertos": 51, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356150", "aciertos": 81, "acreditado": "S", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356156", "aciertos": 51, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356158", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356164", "aciertos": 53, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356208", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356266", "aciertos": 52, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356275", "aciertos": 47, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356298", "aciertos": 51, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356309", "aciertos": 48, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356322", "aciertos": 45, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356329", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356390", "aciertos": 60, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356416", "aciertos": 53, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356498", "aciertos": 65, "acreditado": "S", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356506", "aciertos": 49, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356523", "aciertos": 56, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356558", "aciertos": 101, "acreditado": "S", "detalles": "Cita para entregar documentaci&oacute;n.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356598", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356639", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356656", "aciertos": 48, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356719", "aciertos": 44, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356765", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356768", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356775", "aciertos": 65, "acreditado": "S", "detalles": "Cita para entregar documentaci&oacute;n.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356804", "aciertos": 43, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356840", "aciertos": 45, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356855", "aciertos": 46, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356889", "aciertos": 64, "acreditado": "S", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356934", "aciertos": 49, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356954", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356966", "aciertos": 62, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356977", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356995", "aciertos": 70, "acreditado": "S", "detalles": "Cita para entregar documentaci&oacute;n.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "356998", "aciertos": 63, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "357042", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "357046", "aciertos": 61, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "357048", "aciertos": 52, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "357068", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "357157", "aciertos": 55, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "357159", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "357181", "aciertos": 35, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "357216", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "357249", "aciertos": 57, "acreditado": "-", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "358006", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "359009", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "359010", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "359015", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "359020", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "359021", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "359022", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "359023", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "359024", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "359025", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "359026", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "359027", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "359028", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "359029", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "359032", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "359033", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "359034", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "359035", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "359036", "aciertos": -1, "acreditado": "N", "detalles": "", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" },
+      { "numero": "359041", "aciertos": 79, "acreditado": "S", "detalles": "Cita para entregar documentaci&oacute;n.", "url": "https://primeringreso1.dgae.unam.mx/2025/sitios/CSL/ingresar.html?ev=1b6453892473a467d07372d45eb05abc2031647a" }
+    ];
+    document.addEventListener('DOMContentLoaded', () => {
+        document.getElementById('stat-oferta').textContent = stats.oferta;
+        document.getElementById('stat-aspirantes').textContent = stats.aspirantes;
+        document.getElementById('stat-presentaron').textContent = stats.presentaron;
+        document.getElementById('stat-aciertos').textContent = stats.aciertosMinimos;
+        document.getElementById('stat-seleccionados').textContent = stats.seleccionados;
+        generarBotones(aspirantes);
+        document.getElementById('search-input').addEventListener('input', buscar);
+    });
+    function generarBotones(lista) {
+        const container = document.getElementById('buttons-container');
+        container.innerHTML = '';
+        lista.forEach(item => {
+            const col = document.createElement('div'); col.className = 'col';
+            const link = document.createElement('a');
+            link.className = 'btn btn-number w-100';
+            link.href = item.url || '#';
+            link.innerHTML = `<div><div class="numero">${item.numero}</div>` +
+              `<div class="meta d-flex align-items-center gap-2 mt-2">` +
+              `<div>${item.aciertos >= 0 ? `<span class="badge badge-aciertos rounded-pill px-2">${item.aciertos} aciertos</span>` : ''}</div>` +
+              `<div>${item.acreditado === 'S' ? '<span class="badge badge-status-s rounded-pill px-2">S</span>' : item.acreditado === 'N' ? '<span class="badge badge-status-n rounded-pill px-2">N</span>' : item.acreditado === 'C' ? '<span class="badge badge-status-c rounded-pill px-2">C</span>' :  item.acreditado === '-' ? '<span class="badge bg-light text-dark border rounded-pill px-2">—</span>' : ''}</div>` +
+              `</div></div><div class="detalle">${item.detalles ? item.detalles : '&nbsp;'}</div>`;
+            col.appendChild(link);
+            container.appendChild(col);
+        });
+        document.getElementById('total-count').textContent = aspirantes.length;
+        document.getElementById('showing-count').textContent = lista.length;
+    }
+    function buscar() {
+        const q = document.getElementById('search-input').value.trim().toLowerCase();
+        const filtered = aspirantes.filter(a => {
+            if (!q) return true;
+            const ac = String(a.aciertos);
+            return [a.numero, ac, (a.acreditado||'').toLowerCase(), (a.detalles||'').toLowerCase()].some(field => field.includes(q));
+        });
+        generarBotones(filtered);
+        const no = document.getElementById('no-results');
+        if (filtered.length === 0 && q !== '') no.classList.remove('d-none'); else no.classList.add('d-none');
+    }
+    </script>
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="list-info">
+        <div class="container">
+            <div class="row gy-3">
+                <div class="row gy-3">
+                    <div class="col-12 col-md-6">
+                        <h5 class="fmenor" tabindex="0">Se brinda información de:</h5>
+                        <ul>
+                            <li>Convocatoria para los concursos de selección</li>
+                            <li>Examen ingreso a nivel Bachillerato</li>
+                            <li>Ingreso a Licenciatura por Pase Reglamentado</li>
+                            <li>Informes sobre los Resultados de los concursos de selección</li>
+                            <li>Venta de Guías y Planes de Estudio</li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <h5 class="fmenor ftitulo" tabindex="0">CONTACTO</h5>
+                        <h5 class="fmenor me-3" tabindex="0">
+                            <i class="fa-solid fa-envelope"></i> &nbsp;
+                            <a href="/cdn-cgi/l/email-protection#81e2eeefe2f4f3f2eef2dee5e4def2e4ede4e2e2e8eeefdeb3b1b3b7c1e5e6e0e4aff4efe0ecafecf9" class="link_footer"><span class="__cf_email__" data-cfemail="7a191514190f08091509251e1f25091f161f191913151425484a484c3a1e1d1b1f540f141b17541702">[email&#160;protected]</span></a>
+                        </h5>
+                        <h5 class="fmenor" tabindex="0">
+                            <i class="fa-brands fa-facebook"></i> &nbsp;
+                            <a href="https://www.facebook.com/DGAE.UNAM.Oficial"
+                                class="link_footer">@DGAE.UNAM.Oficial</a>
+                        </h5>
+                        <br>
+                        <h5 class="fmenor ftitulo" tabindex="0">RECURSOS</h5>
+                        <h5 class="fmenor">
+                            <i class="fa-solid fa-sitemap"></i> &nbsp;
+                            <a href="https://www.dgae.unam.mx/mapasitio.html" class="link_footer">Mapa de sitio</a>
+                        </h5>
+                         <h5 class="fmenor">
+                            <i class="fa-solid fa-user-secret"></i> &nbsp;
+                            <a href="https://www.dgae.unam.mx/privacidad_simplificado.html" class="link_footer"
+                                tabindex="0">Aviso de Privacidad</a>
+                        </h5>
+                        <h5 class="fmenor">
+                            <i class="fa-solid fa-shield"></i> &nbsp;
+                            <a href="https://www.dgae.unam.mx/dgaepage/transparencia/index.html" class="link_footer" tabindex="0">Transparencia
+                                DGAE</a>
+                        </h5>
+                        <h5 class="fmenor">
+                            <i class="fa-solid fa-assistive-listening-systems"></i> &nbsp;
+                            <a href="https://www.dgae.unam.mx/herramientas.html" class="link_footer">Accesibilidad</a>
+                        </h5>
+                        <h5 class="fmenor">
+                            <i class="fa-solid fa-file-lines"></i> &nbsp;
+                            <a href="https://escolar1.unam.mx/pdfs/protocolo_actividades_laborales_dgae.pdf"
+                                class="link_footer" tabindex="0" target="_blank">Protocolo Laboral DGAE</a>
+                        </h5>
+                        <h5 class="fmenor">
+                            <i class="fa-solid fa-envelope"></i> &nbsp;
+                            <a href="https://mercurio.dgae.unam.mx/" class="link_footer" tabindex="0"
+                                target="_blank">Correo
+                                Interno @dgae</a>
+                        </h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <br>
+    <div id="fondo" class="py-3">
+        <div class="container text-center">
+            <p class="fmenor" tabindex="0">
+                Hecho en México, Universidad Nacional Autónoma de México (UNAM), todos los derechos reservados 2009 -
+                2018.
+                <br>Esta página puede ser reproducida con fines no lucrativos, siempre y cuando no se mutile, se cite la
+                fuente completa y su dirección electrónica. De otra forma, requiere permiso previo por escrito de la
+                institución.
+            </p>
+            <div class="d-flex justify-content-center">
+                <div class="icon-circle icon-normal d-none d-md-inline-flex" alt="Sitio Responsivo">
+                    <i class="fa-solid fa-television"></i>
+                </div>
+                &nbsp;
+                <div class="icon-circle icon-medio d-inline-flex d-md-none" alt="Sitio Responsivo">
+                    <i class="fa-solid fa-mobile-phone"></i>
+                </div>
+                &nbsp;
+                <div class="icon-circle icon-mini" alt="Sitio Accesible">
+                    <i class="fa-solid fa-universal-access"></i>
+                </div>
+            </div>
+
+            <br>Sitio web administrado por: Dirección General de Administración Escolar<br>
+        </div>
+    </div>
+</footer>
+
+
+
+
+  <!-- Scripts externos (tu sistema) -->
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>  <script src="/assets/js/navbar_v5.js"></script>  <!-- Analytics -->
+  <script src="/assets/js/analytics.js"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"dd4f5d2be76d458688a7cdd103a8ecc0","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a1cbf52aad262321',t:'MTc4NDMxOTczNQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

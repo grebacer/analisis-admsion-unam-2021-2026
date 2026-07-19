@@ -1,0 +1,2 @@
+﻿tipo_segmento,descripcion,k_familias,efecto_fijo,ic95_fijo_inf,ic95_fijo_sup,efecto_aleatorio,ic95_aleatorio_inf,ic95_aleatorio_sup,q_cochran,gl_q,p_q,i2_porcentaje,tau2,intervalo_prediccion_inf,intervalo_prediccion_sup
+TOTAL,Metaanálisis global del cambio de 2026 frente a 2021-2025.,84,0.6916097124962852,0.6799382236585663,0.7032812013340042,0.6328618131859972,0.5893450295212966,0.6763785968506978,986.1510972183553,83,1.7515778309055817e-154,91.58343987710212,0.03306996080845462,0.27379273472313737,0.9919308916488571

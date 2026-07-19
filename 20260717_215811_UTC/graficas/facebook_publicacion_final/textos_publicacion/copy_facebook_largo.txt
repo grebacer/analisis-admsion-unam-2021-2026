@@ -1,0 +1,21 @@
+¿QUÉ TAN EXCEPCIONALES FUERON LOS RESULTADOS DE ADMISIÓN UNAM 2026?
+
+Analicé los resultados públicos de admisión de la UNAM entre 2021 y 2026, no sólo para tres carreras, sino para el conjunto completo de concursos disponibles y para las combinaciones comparables de carrera, plantel y modalidad.
+
+El resultado principal es que 2026 sí representa una ruptura estadística importante.
+
+En el universo agrupado, la media pasó de aproximadamente 56.1 aciertos en 2021–2025 a 69.8 en 2026: una diferencia de +13.7 aciertos.
+
+El cambio tampoco se limita a la media. La mediana aumentó +17.0 aciertos, el percentil 10 cambió +3.0 y el percentil 90 cambió +19.0.
+
+La cola superior creció especialmente: la proporción de personas con 100 aciertos o más pasó de 3.1% en la historia agrupada a 14.2% en 2026, equivalente a 4.6 veces la proporción histórica.
+
+El fenómeno tampoco depende exclusivamente de unas cuantas carreras grandes. 84 de 84 familias comparables —100.0%— aumentaron su media. El resultado permanece al otorgar el mismo peso a cada concurso y al comparar cada carrera–plantel consigo misma mediante modelos de efectos fijos.
+
+Estos datos permiten afirmar que hubo un cambio real, amplio y sistemático en los puntajes observados durante 2026.
+
+Lo que los datos NO permiten afirmar por sí solos es cuál fue la causa. No demuestran que los aspirantes hayan hecho trampa, utilizado inteligencia artificial o recibido ayuda. Tampoco permiten asegurar, sin información adicional, que el examen haya sido más fácil o que una modalidad particular de aplicación explique el fenómeno.
+
+La anomalía estadística es verificable. La explicación causal sigue abierta.
+
+Fuente: elaboración propia con datos públicos de resultados de admisión de la DGAE, UNAM, 2021–2026.

@@ -1,0 +1,19 @@
+{
+  "id_ejecucion": "20260717_185459_UTC",
+  "modo_ejecucion": "piloto",
+  "fecha_inicio_utc": "2026-07-17T19:33:29.988610+00:00",
+  "fecha_fin_utc": "2026-07-17T19:33:52.057582+00:00",
+  "duracion_total_segundos": 22.068972,
+  "paginas_catalogo_activo": 2,
+  "paginas_exitosas_previas": 0,
+  "paginas_pendientes_iniciales": 2,
+  "paginas_exitosas_ejecucion_actual": 2,
+  "paginas_fallidas_ejecucion_actual": 0,
+  "paginas_exitosas_acumuladas": 2,
+  "registros_individuales_acumulados": 32918,
+  "comprobantes_unicos_acumulados": 28913,
+  "filas_descartadas_acumuladas": 2,
+  "archivo_agregados": "/content/Analisis_UNAM_Resultados_2021_2026/datos/01_crudos/resultados_agregados_raw.parquet",
+  "archivo_individuales": "/content/Analisis_UNAM_Resultados_2021_2026/datos/01_crudos/resultados_individuales_raw.parquet",
+  "archivo_bitacora": "/content/Analisis_UNAM_Resultados_2021_2026/datos/01_crudos/bitacora_scraping.parquet"
+}

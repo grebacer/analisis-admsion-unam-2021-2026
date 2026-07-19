@@ -1,0 +1,19 @@
+﻿indicador,valor
+Familias inferenciales recibidas,84
+Familias incluidas en transversalidad,84
+Familias con aumento de media,84
+"Familias con alza en P10, P50 y P90",74
+Familias con alza significativa múltiple,72
+Cambio macro promedio de la media,11.49734612270548
+Cambio ponderado por aspirantes 2026,13.65119243775549
+Efecto aleatorio global Hedges g,0.6328618131859972
+I² global,91.58343987710212
+HHI de aportes positivos,0.046290555704760386
+Gini de aportes positivos,0.6445011515233159
+Familias necesarias para explicar 50% del aporte,10
+Leave-one-out macro siempre positivo,True
+Leave-one-out ponderado siempre positivo,True
+Clasificación global de transversalidad,TRANSVERSALIDAD_MUY_ALTA
+Diagnóstico de concentración,CAMBIO_DISTRIBUIDO_ENTRE_MUCHAS_FAMILIAS
+Diagnóstico de heterogeneidad,HETEROGENEIDAD_MUY_ALTA
+Bootstrap sobre familias,3000

@@ -1,0 +1,22 @@
+﻿variable,nivel,descripcion
+flag_incluir_distribucion,individual,"Registro válido para analizar puntajes: concurso incluido por QA, presentó examen, puntaje válido, comprobante válido y sin duplicado conflictivo."
+proporcion_aciertos,individual,Aciertos divididos entre el máximo configurado del examen.
+distancia_al_techo,individual,Número de reactivos que separan el puntaje del máximo posible.
+distancia_al_corte,individual,Diferencia entre los aciertos individuales y el acierto mínimo publicado.
+percentil_empirico_concurso,individual,Posición porcentual del aspirante dentro de su propio concurso carrera–plantel–año.
+z_aciertos_concurso,individual,Puntaje estandarizado dentro del concurso.
+presion_demanda_aspirantes_por_lugar,concurso,Aspirantes registrados por cada lugar ofertado.
+proporcion_aciertos_ge_100,concurso,Proporción de personas presentadas con al menos 100 aciertos.
+asimetria_cuantil_bowley,concurso,Asimetría robusta construida con los cuartiles.
+gradiente_desplazamiento_p90_menos_p10,comparación histórica,Diferencia entre el cambio del percentil 90 y el cambio del percentil 10. Valores altos indican que la cola superior se desplazó más.
+amplificacion_cola_alta_vs_mediana,comparación histórica,Cambio del percentil 90 menos cambio de la mediana.
+baseline_n_anios,comparación histórica,Número de años previos comparables disponibles.
+flag_aciertos_ge_100,individual,Indica si el aspirante obtuvo al menos 100 aciertos.
+flag_aciertos_ge_105,individual,Indica si el aspirante obtuvo al menos 105 aciertos.
+flag_aciertos_ge_110,individual,Indica si el aspirante obtuvo al menos 110 aciertos.
+flag_aciertos_ge_115,individual,Indica si el aspirante obtuvo al menos 115 aciertos.
+flag_distancia_techo_le_0,individual,Indica si el puntaje quedó a no más de 0 aciertos del máximo.
+flag_distancia_techo_le_1,individual,Indica si el puntaje quedó a no más de 1 aciertos del máximo.
+flag_distancia_techo_le_2,individual,Indica si el puntaje quedó a no más de 2 aciertos del máximo.
+flag_distancia_techo_le_5,individual,Indica si el puntaje quedó a no más de 5 aciertos del máximo.
+flag_distancia_techo_le_10,individual,Indica si el puntaje quedó a no más de 10 aciertos del máximo.

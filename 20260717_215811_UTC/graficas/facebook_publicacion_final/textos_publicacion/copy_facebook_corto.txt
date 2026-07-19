@@ -1,0 +1,7 @@
+Analicé los resultados públicos de admisión de la UNAM entre 2021 y 2026, no sólo para tres carreras, sino para todas las familias comparables de carrera, plantel y modalidad disponibles.
+
+La media agrupada pasó de 56.1 a 69.8 aciertos: un cambio de +13.7. Además, 100.0% de las familias comparables aumentó su media y la proporción de sustentantes con 100 aciertos o más llegó a 14.2%, frente a 3.1% en la historia agrupada.
+
+El cambio es real, amplio y visible en distintos puntos de la distribución. Lo que estos datos no permiten establecer por sí solos es su causa: no prueban trampa, uso de IA, menor dificultad ni un mecanismo único.
+
+Fuente: elaboración propia con datos públicos de resultados de admisión de la DGAE, UNAM.

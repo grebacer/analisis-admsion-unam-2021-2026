@@ -1,0 +1,88 @@
+{
+  "proyecto": {
+    "nombre": "Analisis_resultados_ingreso_UNAM",
+    "descripcion": "Análisis estadístico de las distribuciones de aciertos de los concursos de ingreso a licenciatura de la UNAM.",
+    "version": "0.1.0",
+    "fecha_inicio": "2026-07-17",
+    "id_ejecucion": "20260717_185459_UTC"
+  },
+  "ejecucion": {
+    "modo": "piloto",
+    "anios": [
+      2025,
+      2026
+    ],
+    "anio_base": 2025,
+    "anio_objetivo": 2026,
+    "semilla": 20260717
+  },
+  "universo": {
+    "areas": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "modalidades": [
+      "Escolarizado",
+      "Sistema Universidad Abierta",
+      "Educación a Distancia"
+    ],
+    "carrera_foco": {
+      "nombre_canonico": "Médico Cirujano",
+      "patron_busqueda": "m[eé]dico\\s+cirujano",
+      "area_esperada": 2
+    },
+    "plantel_foco": {
+      "nombre_canonico": "Facultad de Medicina",
+      "patron_busqueda": "facultad\\s+de\\s+medicina|ciudad\\s+universitaria|(?:^|\\s)cu(?:\\s|$)"
+    }
+  },
+  "examen": {
+    "puntaje_minimo_referencia": 0,
+    "puntaje_maximo_referencia": 120,
+    "umbrales_puntaje_alto": [
+      100,
+      105,
+      110,
+      115
+    ],
+    "umbral_efecto_techo": 115
+  },
+  "estadistica": {
+    "alpha": 0.05,
+    "nivel_confianza": 0.95,
+    "bootstrap": 5000,
+    "permutaciones": 5000,
+    "ajuste_multiple": "fdr_bh"
+  },
+  "scraping": {
+    "dominio_principal": "dgae.unam.mx",
+    "timeout_http": [
+      15,
+      60
+    ],
+    "maximo_reintentos": 4,
+    "pausa_minima": 1.0,
+    "pausa_maxima": 2.5,
+    "usar_cache": true,
+    "guardar_html": true
+  },
+  "rutas": {
+    "raiz": "/content/Analisis_UNAM_Resultados_2021_2026",
+    "datos": "/content/Analisis_UNAM_Resultados_2021_2026/datos",
+    "datos_crudos": "/content/Analisis_UNAM_Resultados_2021_2026/datos/01_crudos",
+    "html_crudo": "/content/Analisis_UNAM_Resultados_2021_2026/datos/01_crudos/html",
+    "catalogos": "/content/Analisis_UNAM_Resultados_2021_2026/datos/02_catalogos",
+    "datos_intermedios": "/content/Analisis_UNAM_Resultados_2021_2026/datos/03_intermedios",
+    "datos_procesados": "/content/Analisis_UNAM_Resultados_2021_2026/datos/04_procesados",
+    "qa": "/content/Analisis_UNAM_Resultados_2021_2026/resultados/01_qa",
+    "estadistica_descriptiva": "/content/Analisis_UNAM_Resultados_2021_2026/resultados/02_estadistica_descriptiva",
+    "pruebas_estadisticas": "/content/Analisis_UNAM_Resultados_2021_2026/resultados/03_pruebas_estadisticas",
+    "graficas_analiticas": "/content/Analisis_UNAM_Resultados_2021_2026/resultados/04_graficas_analiticas",
+    "imagenes_facebook": "/content/Analisis_UNAM_Resultados_2021_2026/resultados/05_imagenes_facebook",
+    "exportables": "/content/Analisis_UNAM_Resultados_2021_2026/resultados/06_exportables",
+    "logs": "/content/Analisis_UNAM_Resultados_2021_2026/logs",
+    "cache": "/content/Analisis_UNAM_Resultados_2021_2026/cache"
+  }
+}

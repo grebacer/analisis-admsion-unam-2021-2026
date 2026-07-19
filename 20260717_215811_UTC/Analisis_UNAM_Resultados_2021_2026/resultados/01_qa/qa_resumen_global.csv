@@ -1,0 +1,14 @@
+﻿indicador,valor
+Concursos evaluados,1235
+Concursos QA OK,0
+Concursos QA REVISAR,680
+Concursos QA ERROR,555
+Aptos para análisis automático,0
+Aptos incluyendo revisión,680
+Registros individuales evaluados,1138833
+Puntajes numéricos válidos,950156
+Puntajes fuera de rango,0
+Identificadores inválidos,0
+Duplicados naturales detectados,0
+Duplicados originales en dimensión,0
+Duplicados originales en agregados,0

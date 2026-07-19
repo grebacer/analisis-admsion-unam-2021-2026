@@ -1,0 +1,12 @@
+﻿id_cifra,descripcion,valor,unidad,formula,tabla_origen,columnas_origen,laminas_relacionadas
+CIFRA_01,Media histórica agrupada,56.07174238900088,aciertos,mean(aciertos) para años anteriores a 2026,df_individuos_distribucion,"anio_limpio, aciertos","L00, L01"
+CIFRA_02,Media 2026,69.75313479623824,aciertos,mean(aciertos) para anio_limpio=2026,df_individuos_distribucion,"anio_limpio, aciertos","L00, L01, L05"
+CIFRA_03,Cambio global de la media,13.681392407237361,aciertos,media_2026 - media_historia,df_individuos_distribucion,"anio_limpio, aciertos","L00, L01"
+CIFRA_04,Cambio de la mediana,17.0,aciertos,p50_2026 - p50_historia,df_individuos_distribucion,"anio_limpio, aciertos",L02
+CIFRA_05,Cambio del percentil 10,3.0,aciertos,p10_2026 - p10_historia,df_individuos_distribucion,"anio_limpio, aciertos",L02
+CIFRA_06,Cambio del percentil 90,19.0,aciertos,p90_2026 - p90_historia,df_individuos_distribucion,"anio_limpio, aciertos",L02
+CIFRA_07,Proporción histórica con 100 aciertos o más,0.031026656705056457,proporción,mean(aciertos >= 100) para años históricos,df_individuos_distribucion,"anio_limpio, aciertos","L00, L03"
+CIFRA_08,Proporción 2026 con 100 aciertos o más,0.14184952978056425,proporción,mean(aciertos >= 100) para 2026,df_individuos_distribucion,"anio_limpio, aciertos","L00, L03"
+CIFRA_09,Proporción de familias con aumento,1.0,proporción,n familias con delta_media > 0 / familias comparables,df_inferencia_familias_2026,"familia_concurso_clave, delta_media_2026_menos_historia","L00, L04"
+CIFRA_10,Coeficiente de efectos fijos 2026,12.60969780149836,aciertos,coeficiente anual ponderado del modelo within por familia,df_event_study_efectos_fijos,"variable_resultado, esquema_ponderacion, anio, coeficiente",L07
+CIFRA_11,Proporción del cambio atribuible al componente dentro de familias,0.96354395775203,proporción,efecto_dentro_familias / cambio_total,df_descomposicion_cambio_agregado,"componente, estimacion",L06

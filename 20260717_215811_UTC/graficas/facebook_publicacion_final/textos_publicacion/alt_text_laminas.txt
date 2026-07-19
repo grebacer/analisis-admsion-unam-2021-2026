@@ -1,0 +1,36 @@
+LÁMINA 00 — L00
+Portada del análisis de resultados de admisión UNAM 2026. Presenta tres cifras: la media aumentó +13.7 aciertos frente a la historia agrupada; 100% de las familias comparables aumentó su media; y la proporción de personas con 100 aciertos o más fue 4.6 veces la histórica.
+
+LÁMINA 01 — L01
+Gráfica de densidad que compara la distribución histórica de aciertos, mostrada en gris, con la distribución de 2026, mostrada en rojo. La media histórica es 56.1 y la de 2026 es 69.8 aciertos.
+
+LÁMINA 02 — L02
+Gráfica de líneas con la evolución anual de los percentiles 10, 50 y 90. Las tres series muestran un aumento en 2026; el percentil 10 cambió +3.0, la mediana +17.0 y el percentil 90 +19.0 aciertos.
+
+LÁMINA 03 — L03
+Gráfica de barras agrupadas por año que muestra la proporción de sustentantes con 100 o más y 110 o más aciertos. Las barras de 2026 aparecen destacadas y son mayores que las de años previos.
+
+LÁMINA 04 — L04
+Diagrama de puntos con una observación por familia carrera, plantel y modalidad. Los puntos rojos representan aumentos y los grises disminuciones. 84 de 84 familias presentaron un aumento de su media.
+
+LÁMINA 05 — L05
+Gráfica de líneas que compara la media MICRO, donde cada aspirante pesa igual, con la media MACRO, donde cada concurso pesa igual. Ambas series aumentan en 2026.
+
+LÁMINA 06 — L06
+Gráfica de barras que descompone el cambio agregado en un componente dentro de las mismas familias y un componente de composición. El cambio total es +13.89 aciertos.
+
+LÁMINA 07 — L07
+Gráfica de efectos fijos por año con intervalos de confianza. El coeficiente de 2026 está destacado en rojo y representa una diferencia de +12.6 aciertos frente al año base.
+
+LÁMINA 08 — L08
+Medicina: 2026 modificó la forma de la distribución de aciertos. La imagen compara curvas anuales de densidad de aciertos. La curva de 2026 aparece destacada en rojo y las líneas verticales punteadas indican los aciertos mínimos publicados.
+
+LÁMINA 09 — L09
+Actuaría: 2026 modificó la forma de la distribución de aciertos. La imagen compara curvas anuales de densidad de aciertos. La curva de 2026 aparece destacada en rojo y las líneas verticales punteadas indican los aciertos mínimos publicados.
+
+LÁMINA 10 — L10
+Ingeniería Aeroespacial: 2026 modificó la forma de la distribución de aciertos. La imagen compara curvas anuales de densidad de aciertos. La curva de 2026 aparece destacada en rojo y las líneas verticales punteadas indican los aciertos mínimos publicados.
+
+LÁMINA 11 — L11
+Lámina dividida en dos columnas. La primera enumera lo que los datos sí muestran: aumento de la media, mediana, cola superior y cambio transversal. La segunda enumera lo que no puede asegurarse: trampa, uso de inteligencia artificial, cambio de dificultad o una única explicación causal.
+

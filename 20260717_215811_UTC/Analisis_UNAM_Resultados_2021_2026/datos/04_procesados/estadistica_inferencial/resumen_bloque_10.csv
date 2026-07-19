@@ -1,0 +1,12 @@
+﻿indicador,valor
+Estado,COMPLETADO
+Año objetivo,2026
+Año base,2025
+Tamaño mínimo por grupo,30
+Mínimo de años históricos,2
+Umbral FDR,0.05
+Familias inferidas,84
+Ruta inferencial,/content/Analisis_UNAM_Resultados_2021_2026/datos/04_procesados/estadistica_inferencial
+Duración minutos,0.23454320828119915
+RAM antes de limpieza GB,7.234275817871094
+RAM después de limpieza GB,7.124591827392578

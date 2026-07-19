@@ -1,0 +1,32 @@
+{
+  "fecha_generacion_utc": "2026-07-17T21:57:49.737553+00:00",
+  "anio_objetivo": 2026,
+  "directorio_publicacion": "/content/graficas/facebook_publicacion_final",
+  "marca_agua": "@alexisnathanr",
+  "fuente_datos": "Resultados públicos de admisión de la DGAE, UNAM.",
+  "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+  "plataforma": "Linux-6.6.122+-x86_64-with-glibc2.35",
+  "versiones": {
+    "numpy": "2.0.2",
+    "pandas": "2.2.2",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.0",
+    "statsmodels": "0.14.6",
+    "PIL": "11.3.0"
+  },
+  "universos": {
+    "registros_historia": 212817,
+    "registros_anio_objetivo": 53592,
+    "familias_comparables": 84,
+    "laminas": 12
+  },
+  "parametros_qa": {
+    "ancho_minimo_png": 1600,
+    "alto_minimo_png": 1200,
+    "ratio_minimo": 1.08,
+    "ratio_maximo": 1.45,
+    "tolerancia_numerica_absoluta": 1e-08,
+    "tolerancia_numerica_relativa": 1e-07
+  },
+  "advertencia_metodologica": "Los análisis describen cambios observados y no identifican por sí solos el mecanismo causal."
+}

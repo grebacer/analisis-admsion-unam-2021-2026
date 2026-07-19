@@ -1,0 +1,7 @@
+﻿catalogo_id,anio,url_resultado,diferencia_registros_vs_aspirantes,diferencia_presentaron,diferencia_seleccionados,comprobantes_duplicados,aciertos_fuera_rango,estatus_no_identificado,metodo_parseo,estado_qa_preliminar
+152b639aa5b50449b057,2021,https://www.dgae.unam.mx/Suayed2021/Noviembre/resultados/2/21003006.html,0.0,-64.0,-63.0,0,0,63,TABLA_CON_ENCABEZADOS,REVISAR
+73656760224b3b0ca668,2022,https://www.dgae.unam.mx/Suayed2022/Noviembre/resultados/2/21003006.html,0.0,-61.0,-57.0,0,0,61,TABLA_CON_ENCABEZADOS,REVISAR
+5533b278d4773d3ee647,2023,https://www.dgae.unam.mx/Suayed2023/Noviembre/resultados/2/21003006.html,0.0,-39.0,-39.0,0,0,39,TABLA_CON_ENCABEZADOS,REVISAR
+2d5b1bc8e8869d43c3b8,2024,https://www.dgae.unam.mx/Suayed2024/Noviembre/resultados/2/21003006.html,0.0,-64.0,-64.0,0,0,64,TABLA_CON_ENCABEZADOS,REVISAR
+4cb12bdf16fbd51be127,2025,https://www.dgae.unam.mx/Suayed2025/Noviembre/resultados/2/21003006.html,,,,0,0,0,FALLBACK_POSICIONAL,ERROR
+1d61a3ced5ccfe0e24d2,2026,https://www.dgae.unam.mx/Licenciatura2026/resultados/1/10100035.html,0.0,-41.0,-2.0,0,0,2,TABLA_CON_ENCABEZADOS,REVISAR

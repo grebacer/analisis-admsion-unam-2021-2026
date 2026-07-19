@@ -1,0 +1,3 @@
+﻿tipo_incidencia,severidad,tabla,cantidad,descripcion,fecha_revision_utc
+SELECCIONADO_SIN_ACIERTOS,REVISAR,resultados_individuales,1,Registros seleccionados sin puntaje numérico.,2026-07-17T21:20:08.617341+00:00
+CONFLICTO_PLANTEL,REVISAR,resultados_agregados,5,El plantel del catálogo no coincide con el encabezado.,2026-07-17T21:20:08.626430+00:00

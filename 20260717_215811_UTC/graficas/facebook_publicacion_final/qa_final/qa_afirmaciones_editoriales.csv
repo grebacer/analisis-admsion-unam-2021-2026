@@ -1,0 +1,12 @@
+﻿codigo_lamina,lamina_existe,afirmacion,valor_observado,criterio_respaldo,condicion_cumplida,criticidad,estado
+L00,True,El resultado de 2026 representa un aumento agregado.,13.681392407237361,Cambio global de media > 0.,True,CRITICA,OK
+L00,True,El aumento aparece en la mayoría de las familias comparables.,1.0,Más de 50% de las familias presenta delta de media positivo.,True,CRITICA,OK
+L01,True,La distribución se desplazó hacia puntajes más altos.,P10=+3.00; P50=+17.00; P90=+19.00,"P10, P50 y P90 deben tener cambio positivo.",True,CRITICA,OK
+L03,True,La proporción de puntajes altos aumentó en 2026.,100+: 0.0310 → 0.1418; 110+: 0.0069 → 0.0436,Las proporciones de 100+ y 110+ deben ser mayores en 2026.,True,CRITICA,OK
+L04,True,El aumento no depende únicamente de dos o tres carreras grandes.,LOO macro=True; LOO ponderado=True,El cambio debe permanecer positivo al excluir cada familia individualmente.,True,ALTA,OK
+L05,True,El salto permanece cuando cada concurso recibe el mismo peso.,Macro historia=57.379; macro 2026=67.925,Media MACRO 2026 mayor que la media MACRO histórica.,True,CRITICA,OK
+L06,True,La descomposición reconcilia el cambio agregado.,-8.326672684688674e-15,Cambio total menos efectos dentro y composición debe ser aproximadamente cero.,True,CRITICA,OK
+L07,True,El coeficiente de 2026 permanece positivo al comparar cada familia consigo misma.,coeficiente=12.60969780149836; p=6.261892032355662e-117,"Coeficiente de efectos fijos positivo y, cuando existe, p < 0.05.",True,CRITICA,OK
+L08,True,La distribución de la carrera presenta un cambio respecto de su historia.,delta_media=19.347642674404348; q_KS=0.0,q de Kolmogorov-Smirnov < 0.05 o cambio medio distinto de cero.,True,ALTA,OK
+L09,True,La distribución de la carrera presenta un cambio respecto de su historia.,delta_media=12.114963546949994; q_KS=1.6267499540275765e-48,q de Kolmogorov-Smirnov < 0.05 o cambio medio distinto de cero.,True,ALTA,OK
+L10,True,La distribución de la carrera presenta un cambio respecto de su historia.,delta_media=10.628278252968599; q_KS=1.2545342480107624e-35,q de Kolmogorov-Smirnov < 0.05 o cambio medio distinto de cero.,True,ALTA,OK

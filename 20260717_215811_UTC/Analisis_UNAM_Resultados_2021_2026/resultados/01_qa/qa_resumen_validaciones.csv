@@ -1,0 +1,28 @@
+﻿codigo_validacion,descripcion_validacion,criticidad,estado_validacion,concursos
+V01_DIMENSION_CATALOGO,El concurso existe en la dimensión limpia.,CRITICA,OK,1235
+V02_RESUMEN_AGREGADO,El concurso cuenta con cifras agregadas publicadas.,CRITICA,OK,1235
+V03_REGISTROS_INDIVIDUALES,El concurso contiene registros individuales.,CRITICA,ERROR,15
+V03_REGISTROS_INDIVIDUALES,El concurso contiene registros individuales.,CRITICA,OK,1220
+V04_CONCILIACION_ASPIRANTES,El total de registros individuales concilia con los aspirantes publicados.,CRITICA,NO_EVALUABLE,15
+V04_CONCILIACION_ASPIRANTES,El total de registros individuales concilia con los aspirantes publicados.,CRITICA,OK,1220
+V05_CONCILIACION_PRESENTADOS,Los presentados observados concilian con la cifra publicada.,CRITICA,NO_EVALUABLE,1235
+V06_CONCILIACION_SELECCIONADOS,Los seleccionados observados concilian con la cifra publicada.,CRITICA,ERROR,540
+V06_CONCILIACION_SELECCIONADOS,Los seleccionados observados concilian con la cifra publicada.,CRITICA,NO_EVALUABLE,15
+V06_CONCILIACION_SELECCIONADOS,Los seleccionados observados concilian con la cifra publicada.,CRITICA,OK,680
+V07_ESTATUS_CLASIFICADOS,Todos los registros individuales cuentan con una clasificación operativa de estatus.,ADVERTENCIA,NO_EVALUABLE,15
+V07_ESTATUS_CLASIFICADOS,Todos los registros individuales cuentan con una clasificación operativa de estatus.,ADVERTENCIA,OK,293
+V07_ESTATUS_CLASIFICADOS,Todos los registros individuales cuentan con una clasificación operativa de estatus.,ADVERTENCIA,REVISAR,927
+V08_PUNTAJES_EN_RANGO,Los puntajes numéricos se encuentran entre 0 y 120.,CRITICA,NO_EVALUABLE,15
+V08_PUNTAJES_EN_RANGO,Los puntajes numéricos se encuentran entre 0 y 120.,CRITICA,OK,1220
+V09_IDENTIFICADORES_VALIDOS,La proporción de comprobantes ausentes o vacíos se mantiene dentro del umbral.,ADVERTENCIA,NO_EVALUABLE,15
+V09_IDENTIFICADORES_VALIDOS,La proporción de comprobantes ausentes o vacíos se mantiene dentro del umbral.,ADVERTENCIA,OK,1220
+V10_DUPLICADOS_NATURALES,La proporción de claves naturales duplicadas se mantiene dentro del umbral.,ADVERTENCIA,NO_EVALUABLE,15
+V10_DUPLICADOS_NATURALES,La proporción de claves naturales duplicadas se mantiene dentro del umbral.,ADVERTENCIA,OK,1220
+V11_CORTE_SELECCIONADOS,El mínimo observado entre seleccionados es compatible con el mínimo publicado.,ADVERTENCIA,NO_EVALUABLE,19
+V11_CORTE_SELECCIONADOS,El mínimo observado entre seleccionados es compatible con el mínimo publicado.,ADVERTENCIA,OK,1212
+V11_CORTE_SELECCIONADOS,El mínimo observado entre seleccionados es compatible con el mínimo publicado.,ADVERTENCIA,REVISAR,4
+V12_PRESENTADOS_NO_SUPERAN_ASPIRANTES,La cifra publicada de presentados no supera la cifra de aspirantes.,CRITICA,NO_EVALUABLE,1235
+V13_SELECCIONADOS_NO_SUPERAN_PRESENTADOS,La cifra publicada de seleccionados no supera la cifra de presentados.,CRITICA,NO_EVALUABLE,1235
+V14_PUBLICADOS_NO_NEGATIVOS,Las cifras agregadas publicadas no contienen valores negativos.,CRITICA,NO_EVALUABLE,15
+V14_PUBLICADOS_NO_NEGATIVOS,Las cifras agregadas publicadas no contienen valores negativos.,CRITICA,OK,1220
+V15_METADATOS_MINIMOS,"El concurso conserva año, modalidad, carrera y plantel.",ADVERTENCIA,OK,1235

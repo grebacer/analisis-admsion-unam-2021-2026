@@ -1,0 +1,11 @@
+﻿control,resultado,detalle,criticidad
+Cifras críticas consistentes,True,0 errores; 0 revisiones.,CRITICA
+Archivos técnicos válidos,True,0 errores; 0 revisiones.,CRITICA
+Afirmaciones respaldadas,True,0 errores; 0 revisiones.,CRITICA
+Orden de láminas único,True,12 láminas evaluadas.,ALTA
+Código de lámina único,True,12 códigos únicos.,ALTA
+Texto alternativo completo,True,12 descripciones generadas.,ALTA
+Storyboard generado,True,/content/graficas/facebook_publicacion_final/preview/storyboard_carrusel.png,MEDIA
+Marca de agua registrada,True,@alexisnathanr,CRITICA
+Fuente registrada,True,DGAE,CRITICA
+Estado general,True,APROBADO,CRITICA

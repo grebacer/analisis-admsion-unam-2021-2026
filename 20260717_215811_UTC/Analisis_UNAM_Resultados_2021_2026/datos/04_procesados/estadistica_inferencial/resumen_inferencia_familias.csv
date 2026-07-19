@@ -1,0 +1,13 @@
+﻿indicador,valor
+Registros individuales analizados,266409.0
+Familias elegibles,84.0
+Familias no elegibles,108.0
+Familias con aumento de media,84.0
+Proporción con aumento de media,1.0
+Welch significativo tras FDR,75.0
+KS significativo tras FDR,74.0
+Aumentos robustos,76.0
+Disminuciones robustas,0.0
+Mediana del cambio de media,12.022511944427286
+Mediana de Hedges g,0.6325811618432937
+Segmentos inferenciales,14.0

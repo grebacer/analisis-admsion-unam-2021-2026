@@ -1,0 +1,14 @@
+﻿indicador,valor
+Filas del panel con tamaño suficiente,541
+Familias elegibles para event study,65
+Coeficientes event study generados,70
+Coeficientes de ruptura generados,28
+Familias usadas en descomposición,84
+Cambio agregado reconciliado,13.889067376533212
+Efecto dentro de familias,13.382726949469415
+Efecto de composición,0.5063404270638058
+Bootstrap de descomposición,2500
+Modelos asociativos estimados,4
+Diagnóstico de ruptura,2026_SUPERA_SIGNIFICATIVAMENTE_LA_TENDENCIA_PREVIA
+Diagnóstico de composición,CAMBIO_PRINCIPALMENTE_DENTRO_DE_LAS_MISMAS_FAMILIAS
+Diagnóstico de colas,RUPTURA_MAYOR_EN_LA_COLA_SUPERIOR

@@ -1,0 +1,15 @@
+{
+  "fecha_inicio_utc": "2026-07-17T21:58:11.668986+00:00",
+  "fecha_fin_utc": "2026-07-17T21:59:38.004541+00:00",
+  "duracion_segundos": 86.335555,
+  "origen": "/content",
+  "destino": "/content/drive/MyDrive/RESPALDOS_COLAB/UNAM_ADMISION_2021_2026/snapshots/20260717_215811_UTC",
+  "crear_snapshot": true,
+  "codigo_salida_rsync": 0,
+  "estado": "COMPLETADO",
+  "exclusiones": [
+    "/drive/***",
+    "/.config/***",
+    "/sample_data/***"
+  ]
+}

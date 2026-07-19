@@ -1,0 +1,11 @@
+﻿valor_segmento,concursos,concursos_ok,concursos_revisar,concursos_error,registros_individuales,tipo_segmento
+1,280,0,188,92,216983,area_limpia
+2,266,0,148,118,478164,area_limpia
+3,357,0,134,223,320597,area_limpia
+4,332,0,210,122,123089,area_limpia
+Educación a Distancia,88,0,11,77,63754,modalidad_limpia
+Escolarizado,1021,0,643,378,1027716,modalidad_limpia
+Sistema Universidad Abierta,126,0,26,100,47363,modalidad_limpia
+CU,513,0,197,316,583467,tipo_plantel_limpio
+FES,425,0,227,198,462269,tipo_plantel_limpio
+Otro / por validar,297,0,256,41,93097,tipo_plantel_limpio

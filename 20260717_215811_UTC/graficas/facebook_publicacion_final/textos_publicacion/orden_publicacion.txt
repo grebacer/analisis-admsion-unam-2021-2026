@@ -1,0 +1,14 @@
+ORDEN SUGERIDO DEL CARRUSEL
+
+00. L00 — ¿Qué tan excepcional fue el resultado de admisión UNAM 2026?
+01. L01 — En 2026 la distribución completa se desplazó hacia puntajes más altos
+02. L02 — El cambio de 2026 no se concentró en un solo punto de la distribución
+03. L03 — La fracción de sustentantes con puntajes altos creció con especial fuerza en 2026
+04. L04 — El aumento no dependió únicamente de dos o tres carreras grandes
+05. L05 — El salto persiste aunque cada concurso reciba exactamente el mismo peso
+06. L06 — El cambio global puede separarse entre puntajes y composición
+07. L07 — Al comparar cada carrera–plantel consigo misma, 2026 sigue separado de los años previos
+08. L08 — Medicina: 2026 modificó la forma de la distribución de aciertos
+09. L09 — Actuaría: 2026 modificó la forma de la distribución de aciertos
+10. L10 — Ingeniería Aeroespacial: 2026 modificó la forma de la distribución de aciertos
+11. L11 — Los datos muestran una ruptura real; no explican por sí solos su causa

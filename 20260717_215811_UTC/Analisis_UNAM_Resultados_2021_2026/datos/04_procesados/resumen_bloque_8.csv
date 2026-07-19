@@ -1,0 +1,11 @@
+﻿indicador,valor
+Universo QA seleccionado,con_revision
+Concursos incluidos por QA,680
+Registros individuales limpios,1138833
+Registros válidos para distribución,266409
+Concursos con métricas derivadas,680
+Familias con línea base histórica,172
+Familias observadas en 2026,142
+Familias 2026 con al menos 3 años históricos,96
+Umbrales altos calculados,"100, 105, 110, 115"
+Distancias al techo calculadas,"0, 1, 2, 5, 10"
